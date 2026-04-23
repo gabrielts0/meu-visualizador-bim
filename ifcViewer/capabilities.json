@@ -1,0 +1,47 @@
+{
+    "dataRoles": [
+        {
+            "displayName": "Revit Element IDs",
+            "name": "revitIds",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Values",
+            "name": "values",
+            "kind": "Measure"
+        }
+    ],
+    "dataViewMappings": [
+        {
+            "categorical": {
+                "categories": {
+                    "for": { "in": "revitIds" },
+                    "dataReductionAlgorithm": { "top": { "count": 10000 } }
+                },
+                "values": {
+                    "select": [
+                        { "bind": { "to": "values" } }
+                    ]
+                }
+            }
+        }
+    ],
+    "objects": {
+        "ifcSettings": {
+            "displayName": "IFC Settings",
+            "properties": {
+                "ifcUrl": {
+                    "displayName": "IFC File URL",
+                    "type": { "text": true }
+                },
+                "highlightColor": {
+                    "displayName": "Highlight Color",
+                    "type": { "fill": { "solid": { "color": true } } }
+                }
+            }
+        }
+    },
+    "privileges": [
+        { "name": "WebAccess", "essential": true, "parameters": ["*"] }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "meu-visualizador-bim",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "vite": "^8.0.9"
+  },
+  "dependencies": {
+    "three": "^0.135.0",
+    "web-ifc": "^0.0.77",
+    "web-ifc-viewer": "^1.0.218"
+  }
+}
