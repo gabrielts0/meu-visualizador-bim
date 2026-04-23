@@ -82,3 +82,13 @@ async function start() {
 
 // Executa a função
 start();
+
+const urlParams = new URLSearchParams(window.location.search);
+const idUrl = urlParams.get('id');
+
+if (idUrl) {
+    // Aguarda um pequeno tempo para garantir que o modelo carregou totalmente
+    setTimeout(() => {
+        window.selecionarPorRevitID(idUrl);
+    }, 1000);
+}
